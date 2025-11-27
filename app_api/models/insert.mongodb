@@ -1,0 +1,68 @@
+const database = 'mekanbul';
+use(database);
+
+db.venues.insertMany([
+  {
+    "name": "Barida Cam Kafe",
+    "address": "Süleyman Demirel Üniversitesi",
+    "rating": 5,
+    "foodanddrink": ["çay", "kahve", "pasta"],
+    "coordinates": [37.83226584629666, 30.524732239878013],
+    "hours": [
+      { "days": "Pazartesi-Cuma", "open": "9:00", "close": "23:00", "isClosed": false },
+      { "days": "Cumartesi-Pazar", "open": "11:00", "close": "17:00", "isClosed": false }
+    ]
+  },
+  {
+    "name": "Kule Kafe",
+    "address": "Isparta Merkez",
+    "rating": 4,
+    "foodanddrink": ["kahvaltı", "çay", "tost"],
+    "coordinates": [37.7689, 30.5524],
+    "hours": [
+      { "days": "Pazartesi-Cuma", "open": "8:00", "close": "22:00", "isClosed": false },
+      { "days": "Cumartesi-Pazar", "open": "9:00", "close": "21:00", "isClosed": false }
+    ]
+  },
+  {
+    "name": "Lavanta Bahçesi Kafe",
+    "address": "Kuyucak, Isparta",
+    "rating": 5,
+    "foodanddrink": ["lavanta limonatası", "kahve", "tatlı"],
+    "coordinates": [37.6091, 30.4415],
+    "hours": [
+      { "days": "Her gün", "open": "10:00", "close": "20:00", "isClosed": false }
+    ]
+  },
+  {
+    "name": "Altınkum Sahil Kafe",
+    "address": "Eğirdir, Isparta",
+    "rating": 4,
+    "foodanddrink": ["balık", "dondurma", "kahve"],
+    "coordinates": [37.8764, 30.8542],
+    "hours": [
+      { "days": "Her gün", "open": "9:00", "close": "23:30", "isClosed": false }
+    ]
+  },
+  {
+    "name": "Kanal Kafe",
+    "address": "Kaymakkapı Meydanı, Isparta",
+    "rating": 3,
+    "foodanddrink": ["çay", "simit", "gazoz"],
+    "coordinates": [37.7699, 30.5520],
+    "hours": [
+      { "days": "Pazartesi-Cumartesi", "open": "7:00", "close": "21:00", "isClosed": false },
+      { "days": "Pazar", "open": "9:00", "close": "19:00", "isClosed": false }
+    ]
+  },
+  {
+    "name": "SDÜ Botanik Kafe",
+    "address": "Süleyman Demirel Üniversitesi Botanik Park",
+    "rating": 5,
+    "foodanddrink": ["kahve", "waffle", "smoothie"],
+    "coordinates": [37.8308, 30.5259],
+    "hours": [
+      { "days": "Her gün", "open": "8:30", "close": "22:00", "isClosed": false }
+    ]
+  }
+]);
